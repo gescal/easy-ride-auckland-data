@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "build": 1796321413,
+ "feedStart": 20261126,
+ "feedEnd": 20270321,
+ "feedVersion": "VDV_EOD_119_4_D_341.08584053172884102399971350497CU29",
+ "generated": "2026-12-03",
+ "minAppBuild": 1,
+ "source": "Auckland Transport GTFS (https://at.govt.nz), CC BY 4.0; converted for Easy Ride Auckland",
+ "files": {
+  "timetable": {
+   "path": "timetable.sqlite.deflate",
+   "sha256": "9c5b618d42aa300debe88a34395c49a6f90031422556bb0ee850722f37467b33",
+   "bytes": 14721024,
+   "deflatedBytes": 3318404
+  },
+  "transit": {
+   "path": "transit.json.deflate",
+   "sha256": "5635fd5c88089191b020ed58d64689d08f0375f548c28115bb0318ca2aa5f6f0",
+   "bytes": 984117,
+   "deflatedBytes": 183068
+  }
+ }
+}
